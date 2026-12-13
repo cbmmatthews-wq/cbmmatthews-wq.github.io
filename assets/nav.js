@@ -1,5 +1,5 @@
 // =============================================================================
-// nav.js — top navigation + back-to-top button, defined once,
+// nav.js — TEMPORARY exam-prep menu. Top navigation + back-to-top button,
 //          rendered on every page automatically.
 // To add a unit: add to the Class Units dropdown.
 // To add a Core / Project Context / Creativity / Social item: add to the
@@ -14,191 +14,44 @@ const navConfig = {
     label: '<span style="color:var(--blue);">/</span><span style="color:var(--red);">/</span>cbmatthe',
     href: 'index.html'
   },
+  // TEMPORARY EXAM-PREP MENU. The full menu (units, resources, quick hits)
+  // is in the saved original nav.js. No pages were deleted; they're just
+  // not listed here for now.
+  // A separator with a `label` shows a short dashed line followed by that
+  // label (e.g. "- - - - -  Extras").
   items: [
     { label: 'Home', href: 'index.html' },
     {
-      label: 'Class Units',
+      label: 'Media Planning',
       dropdown: [
-        { label: 'Intro: A Course Built Against the Current', href: 'intro.html' },
-        { label: 'Unit 1 — IMC',                href: 'unit-1-imc.html' },
-        {
-          // Non-clickable parent. Hovering it reveals the flyout below.
-          label: 'Unit 2',
-          submenu: [
-            { label: 'Unit 2A — Brand Foundations', href: 'unit-2a-brand-foundations.html' },
-            { label: 'Unit 2B — Brand Mechanics',   href: 'unit-2b-brand-mechanics.html' },
-            { label: 'Unit 2C — Blanding',          href: 'unit-2c-blanding.html' }
-          ]
-        },
-        { label: 'Unit 3 — STP',                href: 'unit-3-stp.html' },
-        {
-          // Non-clickable parent. Hovering it reveals the flyout below.
-          label: 'Unit 4',
-          submenu: [
-            { label: 'Unit 4A — Getting Through', href: 'unit-4a-getting-through.html' },
-            { label: 'Unit 4B — Deciding',        href: 'unit-4b-deciding.html' },
-            { label: 'Unit 4C — Moving Them',     href: 'unit-4c-moving.html' }
-          ]
-        },
-        {
-          // Non-clickable parent. Hovering it reveals the flyout below.
-          label: 'Unit 5 — Creativity',
-          submenu: [
-            { label: 'Start Here',            href: 'creative-intro.html' },
-            { label: '1 Why Creative',        href: 'creative-1-why-creative.html' },
-            { label: '2 Brainstorming',       href: 'creative-2-brainstorming.html' },
-            { label: '3 The Big Idea',        href: 'creative-3-big-idea.html' },
-            { label: '4 Appeals & Execution', href: 'creative-4-appeals-execution.html' },
-            { label: '5 Humor',               href: 'creative-5-humor.html' },
-            { label: '6 Video',               href: 'creative-6-video.html' },
-            { label: '7 Awareness',           href: 'creative-7-awareness.html' },
-            { label: '8 Helpful Content',     href: 'creative-8-helpful-content.html' },
-            { label: '9 Performance',         href: 'creative-9-performance.html' },
-            { label: '10 AI in Creative',     href: 'creative-10-ai.html' },
-            { label: '11 Judging Creative',   href: 'creative-11-judging.html' }
-          ]
-        },
-        {
-          // Non-clickable parent. Hovering it reveals the flyout below.
-          label: 'Unit 6 — Social Media',
-          submenu: [
-            { label: '1 The State of Social',   href: 'social-1-state.html' },
-            { label: '2 Organic / Owned',       href: 'social-2-organic.html' },
-            { label: '3 Paid Social',           href: 'social-3-paid.html' },
-            { label: '4 Doing It Better',       href: 'social-4-doing-better.html' },
-            { label: '5 IMC, PESO & Callbacks', href: 'social-5-imc-callbacks.html' }
-          ]
-        }
-        // Add more units here as they're built
+        { label: 'Media Planning Basics', href: 'media-planning.html' },
+        { separator: true, label: 'Extras, if needed?' },
+        { label: 'Traditional Media',     href: 'media-planning-traditional.html' },
+        { label: 'Digital Media',         href: 'media-planning-digital.html' }
       ]
     },
     {
-      label: 'Resources',
-      megaMenu: {
-        columns: [
-          {
-            title: 'Core',
-            items: [
-              { label: 'What is IMC',       href: 'imc.html' },
-              { label: 'PESO',              href: 'peso.html' },
-              { label: 'The Funnel',        href: 'funnel.html' },
-              { label: 'Promotional Mix',   href: 'promotional-mix.html' },
-              { label: 'Touch Points',      href: 'touch-points.html' },
-              { label: 'Repetition',        href: 'repetition.html' },
-              { label: 'Brand vs. Perf',    href: 'brand-vs-performance.html' },
-              { label: '2024 Ad Spend',     href: 'ad-spend.html' }
-            ]
-          },
-          {
-            title: 'Project Context',
-            items: [
-              { label: 'Intro · Background',          href: 'context-intro.html' },
-              { label: '01 · Category',               href: 'context-1-category.html' },
-              { label: '02 · Growth',                 href: 'context-2-growth.html' },
-              { label: '03 · Position & Price',       href: 'context-3-position.html' },
-              { label: '04 · Distribution',           href: 'context-4-distribution.html' },
-              { label: '05 · Marketing Spend',        href: 'context-5-spend.html' },
-              { label: '06 · Promotions',             href: 'context-6-promotions.html' },
-              { label: '07 · Competition',            href: 'context-7-competition.html' },
-              { label: 'Tool A · Segment',            href: 'context-tool-a-segment.html' },
-              { label: 'Tool B · Evidence',           href: 'context-tool-b-evidence.html' }
-            ]
-          },
-          {
-            title: 'Creativity',
-            items: [
-              { label: 'Start Here',            href: 'creative-intro.html' },
-              { label: '1 Why Creative',        href: 'creative-1-why-creative.html' },
-              { label: '2 Brainstorming',       href: 'creative-2-brainstorming.html' },
-              { label: '3 The Big Idea',        href: 'creative-3-big-idea.html' },
-              { label: '4 Appeals & Execution', href: 'creative-4-appeals-execution.html' },
-              { label: '5 Humor',               href: 'creative-5-humor.html' },
-              { label: '6 Video',               href: 'creative-6-video.html' },
-              { label: '7 Awareness',           href: 'creative-7-awareness.html' },
-              { label: '8 Helpful Content',     href: 'creative-8-helpful-content.html' },
-              { label: '9 Performance',         href: 'creative-9-performance.html' },
-              { label: '10 AI in Creative',     href: 'creative-10-ai.html' },
-              { label: '11 Judging Creative',   href: 'creative-11-judging.html' }
-            ]
-          },
-          {
-            title: 'Social',
-            items: [
-              { label: '1 The State of Social',   href: 'social-1-state.html' },
-              { label: '2 Organic / Owned',       href: 'social-2-organic.html' },
-              { label: '3 Paid Social',           href: 'social-3-paid.html' },
-              { label: '4 Doing It Better',       href: 'social-4-doing-better.html' },
-              { label: '5 IMC, PESO & Callbacks', href: 'social-5-imc-callbacks.html' },
-              { separator: true },
-              // Companion readings — held back pending revision. Muted (grey
-              // italic) and non-clickable; drop `disabled: true` to publish.
-              { label: 'Influencers',       href: 'influencers.html',  muted: true, disabled: true },
-              { label: 'UGC',               href: 'ugc.html',          muted: true, disabled: true },
-              { separator: true },
-              // Working guides. Not built yet: muted + disabled so they show
-              // in the menu without sending anyone to a 404. Remove
-              // `disabled: true` on each as its page goes live.
-              { label: 'Content Pillars',   href: 'content-pillars.html',    muted: true, disabled: true },
-              { label: 'Hooks & CTAs',      href: 'hooks-and-ctas.html',     muted: true, disabled: true },
-              { label: 'Social Media Audit', href: 'social-media-audit.html', muted: true, disabled: true }
-            ]
-          },
-          {
-            title: 'Media Planning & PR',
-            items: [
-              { label: 'Media Planning Basics', href: 'media-planning.html' },
-              { separator: true, dashed: true },
-              { label: 'Traditional Media',     href: 'media-planning-traditional.html' },
-              { label: 'Digital Media',         href: 'media-planning-digital.html' },
-              { separator: true, dashed: true },
-              // PR: the main page, then its companion pages.
-              { label: 'PR Basics',             href: 'pr-basics.html' },
-              { label: 'Earning Earned',        href: 'earning-earned.html' },
-              { label: 'Share-Worthy',          href: 'share-worthy.html' },
-              { label: 'Crises & Rumors',       href: 'crisis-and-rumors.html' },
-              { label: 'Cause Marketing',       href: 'cause-marketing.html' },
-              { label: 'Do Celebrities Sell?',  href: 'celebrity-effectiveness.html' },
-              { label: 'Sponsorship & Ambush',  href: 'sponsorship-ambush.html' },
-              { label: 'Earned Media & AI',     href: 'earned-media-ai.html' }
-            ]
-          }
-        ]
-      }
+      label: 'PR',
+      dropdown: [
+        { label: 'PR Basics',             href: 'pr-basics.html' },
+        { separator: true, label: 'Also needed' },
+        { label: 'Earning Earned',        href: 'earning-earned.html' },
+        { label: 'Share-Worthy',          href: 'share-worthy.html' },
+        { separator: true, label: 'Extras' },
+        { label: 'Crises & Rumors',       href: 'crisis-and-rumors-examprep.html' },
+        { label: 'Cause Marketing',       href: 'cause-marketing-examprep.html' },
+        { label: 'Do Celebrities Sell?',  href: 'celebrity-effectiveness-examprep.html' },
+        { label: 'Sponsorship & Ambush',  href: 'sponsorship-ambush-examprep.html' },
+        { label: 'Earned Media & AI',     href: 'earned-media-ai-examprep.html' }
+      ]
     },
     {
-      label: 'Quick Hits / Examples',
-      megaMenu: {
-        columns: [
-          {
-            title: 'Quick Hits',
-            items: [
-              { label: 'Does Advertising Raise Prices?', href: 'advertising-and-prices.html' },
-              { label: 'Cause Marketing',                href: 'cause-marketing.html' },
-              { label: 'Zone of Indifference',           href: 'zone-of-indifference.html' },
-              { label: 'V8+Energy Personas',             href: 'v8-personas.html' }
-            ]
-          },
-          {
-            title: 'Quick Hits 2',
-            items: [
-              { label: 'Earning Earned',        href: 'earning-earned.html' },
-              { label: 'Share-Worthy',          href: 'share-worthy.html' },
-              { label: 'Social Field Notes',    href: 'social-field-notes.html' },
-              { label: 'Do Celebrities Sell?',  href: 'celebrity-effectiveness.html' }
-              // Add more Quick Hits here as they're built
-            ]
-          },
-          {
-            title: 'Examples',
-            items: [
-              { label: 'Nike: Same Soul, Different Words',      href: 'nike-same-soul.html' },
-              { label: 'Off the Swoosh Path: Hoka & On',        href: 'off-the-swoosh-path.html' },
-              { label: 'Gucci: From Logomania to Luxury Sport', href: 'gucci-luxury-sport.html' }
-              // Add more examples here as they're built
-            ]
-          }
-        ]
-      }
+      // Placeholder for the next piece of content. Rename the label and swap
+      // the disabled item for real links when the page is ready.
+      label: 'Coming Soon',
+      dropdown: [
+        { label: 'Coming soon', href: '#', disabled: true }
+      ]
     }
   ]
 };
@@ -270,6 +123,14 @@ const navConfig = {
           </li>`;
         }
 
+        // Separator: a solid rule, or with `label`, a short dashed line
+        // ("- - - - -") followed by a small muted label.
+        if (sub.separator) {
+          if (sub.label) {
+            return `<li aria-hidden="true" style="padding:8px 23px 3px;font-size:12px;font-style:italic;color:var(--muted);white-space:nowrap;cursor:default;"><span style="letter-spacing:1px;font-style:normal;">- - - - -</span>&nbsp;&nbsp;${sub.label}</li>`;
+          }
+          return `<li aria-hidden="true" style="border-top:1px solid var(--rule);margin:7px 0 6px;"></li>`;
+        }
         // Disabled items render greyed out and don't navigate anywhere.
         if (sub.disabled) {
           return `<li><a href="#" class="disabled" onclick="return false;" aria-disabled="true" style="opacity:0.45;cursor:default;pointer-events:none;">${sub.label}</a></li>`;
